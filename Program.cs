@@ -10,7 +10,7 @@ public class Program
         IServicoEnvio motorEmail = new ServicoSmtpEmail();
         IServicoEnvio motorSms = new ServicoSms();
 
-        fila.Add(new Alerta("cliente@gmail.ag", "Fatura", "Pague o boleto.", motorEmail));
+        fila.Add(new Alerta("cliente@gmail.com", "Fatura", "Pague o boleto.", motorEmail));
         fila.Add(new Alerta("31999999999", "", "Seu token é 123.", motorSms));
 
         foreach (Alerta item in fila)
